@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Contatos Lite</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Lista de Contatos Lite</h1>
+
+        <form id="contact-form">
+            <h2>Novo Contato</h2>
+            <input type="text" id="contact-name" placeholder="Nome" >
+            <input type="email" id="contact-email" placeholder="E-mail" >
+            <input type="tel" id="contact-phone" placeholder="Telefone" >
+            <button type="submit">Adicionar Contato</button>
+        </form>
+
+        <div class="contact-list-container">
+            <h2>Contatos Cadastrados</h2>
+            <table id="contact-table">
+                <thead>
+                    <tr>
+                        <th>Nome</th>
+                        <th>E-mail</th>
+                        <th>Telefone</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
